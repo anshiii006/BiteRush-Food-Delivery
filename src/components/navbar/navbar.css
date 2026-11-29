@@ -1,48 +1,35 @@
-.navbar {
-    padding: 20px 0px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+
+.navbar-menu li {
+    position: relative;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.navbar-menu li:hover {
+    color: #ff5a36;
+}
+
+.navbar-menu li.active::after {
+    content: '';
+    position: absolute;
+    width: 50%;
+    height: 3px;
+    background: #ff5a36;
+    bottom: -8px;
+    left: 25%;
+    border-radius: 10px;
 }
 
 .navbar .logo {
-    width: 150px;
-}
-
-.navbar-menu {
-    display: flex;
-    list-style: none;
-    gap: 30px;
-    color: #49557e;
-    font-size: 18px;
-}
-
-.navbar-menu li {
     cursor: pointer;
+    transition: transform 0.3s ease;
 }
 
-.navbar-right {
-    display: flex;
-    align-items: center;
-    gap: 40px;
-}
-
-.navbar-right img {
-    width: 25px;
-    cursor: pointer;
-}
-
-.navbar-right button {
-    background: transparent;
-    font-size: 16px;
-    color: #49557e;
-    border: 1px solid tomato;
-    padding: 10px 30px;
-    border-radius: 50px;
-    cursor: pointer;
-    transition: 0.3s;
+.navbar .logo:hover {
+    transform: scale(1.05);
 }
 
 .navbar-right button:hover {
-    background: #fff4f2;
+    background: #ff5a36;
+    color: white;
 }
