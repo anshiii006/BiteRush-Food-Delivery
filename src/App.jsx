@@ -1,10 +1,15 @@
-import React from 'react'
 
-const App = () => {
+import React from 'react'
+import Navbar from './components/navbar/navbar'
+import Header from './components/header/header'
+import ExploreMenu from './components/exploreMenu/exploreMenu'
+
+function App() {
   return (
-    <div className='App'>
-      <navbar />
-      
+    <div className="app">
+      <Navbar />
+      <Header />
+      <ExploreMenu />
     </div>
   )
 }

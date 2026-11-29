@@ -1,12 +1,28 @@
+
 import React from 'react'
 import './navbar.css'
+import { assets } from '../../assets/assets'
 
-const navbar = () => {
+const Navbar = () => {
   return (
-    <div className='navbar'>
-      
+    <div className="navbar">
+
+      <img className="logo" src={assets.logo} alt="logo" />
+
+      <ul className="navbar-menu">
+        <li>Home</li>
+        <li>Menu</li>
+        <li>Mobile App</li>
+        <li>Contact Us</li>
+      </ul>
+
+      <div className="navbar-right">
+        <img src={assets.basket_icon} alt="Basket" />
+        <button>Sign In</button>
+      </div>
+
     </div>
   )
 }
 
-export default navbar
+export default Navbar
